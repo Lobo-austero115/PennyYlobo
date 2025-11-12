@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<figure>
+  <img
+    src="https://pbs.twimg.com/media/FMtxux8WYAEQcv-?format=jpg&name=medium"
+    alt="producto"
+    style="max-width:300px; height:auto; display:block;"
+  />
+</figure>
+
+
+  <meta charset="UTF-8">
+  <title>Inicio de Sesión / Registro</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1a1a1a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: rgb(255, 255, 255);
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgb(255, 0, 0);
+      width: 350px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    input[type="text"], input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #000000;
+      border-radius: 5px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: #4CAF50;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .social-login button {
+      margin-top: 10px;
+    }
+    .google {
+      background-color: #db4437;
+    }
+    .facebook {
+      background-color: #3b5998;
+    }
+    .toggle {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+    .toggle a {
+      color: #4CAF50;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    #registro {
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Iniciar Sesión</h2>
+    <form id="loginForm">
+      <input type="email" id="loginCorreo" placeholder="Correo electrónico" required>
+      <input type="password" id="loginContraseña" placeholder="Contraseña" required>
+      <button type="submit">Entrar</button>
+    </form>
+
+    <div class="social-login">
+      <button class="google">Continuar con Google</button>
+      <button class="facebook">Continuar con Facebook</button>
+    </div>
+
+    <div class="toggle">
+      ¿No tienes cuenta? <a onclick="mostrarRegistro()">Crear una</a>
+    </div>
+
+    <div id="registro">
+      <h2>Crear Cuenta</h2>
+      <form id="registroForm">
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="email" id="correo" placeholder="Correo electrónico" required>
+        <input type="password" id="contraseña" placeholder="Contraseña" required>
+        <button type="submit">Registrarse</button>
+      </form>
+    </div>
+  </div>
+
+<div class="col-md-4">
+  <div class="card">
+    <video controls preload="metadata" width="700" height="380" poster="https://www.shutterstock.com/image-vector/use-earphones-better-experience-vector-260nw-2165989797.jpg">
+
+      <source src="https://rr1---sn-a5mekn6z.googlevideo.com/videoplayback?expire=1762931634&ei=Ut8TaYWlNruZsfIPybXy2Qc&ip=91.198.95.103&id=o-AF6BIlGQ_Pl12dYoRjI9ZGzFa08gsW-quzMruDVQR2lx&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=13&rms=au%2Cau&bui=AdEuB5QsfdpBrIAHvqDKmvzuf3ff_33eFr0_Xz_CGVRawfd2vjXPbD9FBnQQTJrZ9xU5qTIc5petzfYb&spc=6b0G_E4e-AQCSFX_oE3haE98W9RQnCCM-Gsnvy5Kyj7SXc2i3CMBmvhcLXVdLwwDheY&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&cnr=14&ratebypass=yes&dur=254.003&lmt=1665374262908316&fexp=51552689,51565115,51565681,51580968&c=ANDROID&txp=6218224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=AJfQdSswRQIhAJ-5tJPo6nQXBrfFNO8p5otX87i57ndP8IiCT1sZhKx_AiAO6q9hPwGpyxdC2Xn2sJXou-LcIh5ikEmc4-KuhlAabw%3D%3D&rm=sn-nx5zk7e&rrc=104,191,191&req_id=5fb1c4e096bba3ee&ipbypass=yes&cm2rm=sn-uvu5a2a5t-hxmlr7z,sn-q4fe7y76&redirect_counter=3&cms_redirect=yes&cmsv=e&met=1762910038,&mh=Ox&mip=187.251.241.201&mm=39&mn=sn-a5mekn6z&ms=ltr&mt=1762909701&mv=m&mvi=1&pl=24&lsparams=cps,ipbypass,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRgIhANY3qqDvDeRWrsE1FXy8j9LZhow9sbfxFIySJvkik2aaAiEA17TMrzG9LAPKQJ5oZ-ZvOYMUIWEnGYu6trIrxkRfTMo%3D" type="video/mp4">
+      
+    </video>
+    
+  </div>
+
+  </div>
+</div>
+
+  <script>
+    // Mostrar sección de registro
+    function mostrarRegistro() {
+      document.getElementById("registro").style.display = "block";
+    }
+
+    // Guardar datos y redirigir desde login
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const correo = document.getElementById("loginCorreo").value;
+      const contraseña = document.getElementById("loginContraseña").value;
+
+      localStorage.setItem("correo", correo);
+      localStorage.setItem("contraseña", contraseña);
+
+      window.location.href = "index.html";
+    });
+
+    // Guardar datos y redirigir desde registro
+    document.getElementById("registroForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value;
+      const correo = document.getElementById("correo").value;
+      const contraseña = document.getElementById("contraseña").value;
+
+      localStorage.setItem("nombre", nombre);
+      localStorage.setItem("correo", correo);
+      localStorage.setItem("contraseña", contraseña);
+
+      window.location.href = "index.html";
+    });
+  </script>
+</body>
+</html>
